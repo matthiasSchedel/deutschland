@@ -1,0 +1,11 @@
+{
+  "total_companies": 10,
+  "successful_companies": 0,
+  "failed_companies": 4,
+  "total_reports": 0,
+  "total_size_mb": 0,
+  "total_retries": 12,
+  "total_connection_errors": 0,
+  "total_html_errors": 0,
+  "start_time": 1743279723.741426
+}
